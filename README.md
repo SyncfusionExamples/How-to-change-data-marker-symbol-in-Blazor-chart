@@ -1,16 +1,59 @@
 # How-to-change-data-marker-symbol-in-Blazor-chart.
 
-This article explains how to change data marker symbol in Blazor Chart Component.
+## Overview
 
-**Changing marker symbol in Blazor chart**
+This sample demonstrates how to customize data marker symbols in a Syncfusion [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) component. The application displays a line chart bound to a collection of data points and enables chart markers for each point in the series. By configuring the marker shape, the sample replaces the default circular marker with a diamond marker, making it easier to visually distinguish charted values and improve chart readability.
 
-[Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) provides data markers to adorn the data points with different shapes and labels. It is enabled by setting [Visible](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartCommonMarker.html#Syncfusion_Blazor_Charts_ChartCommonMarker_Visible) Property of [ChartMarker](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartMarker.html) to **true**. 
+The implementation focuses on marker customization that can be applied to chart series when highlighting data points is important for analysis, reporting, or presentation scenarios.
 
-The default shape of data marker in [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) is **Circle**. It can be assigned different shapes such as Rectangle, Circle, Diamond etc., by using the [Shape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartCommonMarker.html#Syncfusion_Blazor_Charts_ChartCommonMarker_Shape) property. 
+## Features
 
-The following code illustrates how to use the [Shape](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartCommonMarker.html#Syncfusion_Blazor_Charts_ChartCommonMarker_Shape) property to change the data marker symbol.
+- **Custom Data Marker Symbols** - Demonstrates how to customize data marker shapes in a Blazor Chart to improve data visualization.
+- **Multiple Marker Types** - Shows the usage of various built-in marker symbols such as Circle, Diamond, Rectangle, Triangle, Pentagon, and InvertedTriangle.
+- **Series-Level Customization** - Applies custom marker symbols to individual chart series for better distinction between data sets.
+- **Enhanced Data Visualization** - Improves chart readability by using visually distinctive marker shapes for data points.
+- **Data Point Identification** - Helps users quickly identify and analyze data values through customized marker representations.
+- **Flexible Marker Configuration** - Demonstrates configuring marker appearance, including symbol type, size, and visibility.
+- **Improved Chart Presentation** - Enhances the overall look and feel of charts with tailored marker designs.
+- **Interactive Chart Experience** - Combines customized markers with chart features such as tooltips, legends, and data labels.
+- **Syncfusion Chart Integration** - Showcases marker customization capabilities available in the Syncfusion Blazor Chart component.
+- **Business Reporting Scenario** - Provides a practical approach for highlighting important data trends, comparisons, and key performance indicators in charts.
 
-**Index.razor**
+## Prerequisites
+
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`MarkerSymbol.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `MarkerSymbol.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code examples
 
 ```cshtml
 
@@ -51,12 +94,8 @@ The following screenshot illustrates the output of the above code snippet.
 
 ![](/marker.png)
 
-**Conclusion**
+## References
 
-I hope you enjoyed learning how to change data marker symbol in Blazor Chart Component.
+* **Documentation**: https://help.syncfusion.com/chart-sdk/blazor/charts/data-markers#customization
 
-You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://blazor.syncfusion.com/documentation/chart/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=bootstrap5) to understand how to create and manipulate data.
-
-For current customers, you can check out our components from the [License and Downloads](https://www.syncfusion.com/sales/teamlicense) page. If you are new to Syncfusion, you can try our 30-day [free trial](https://www.syncfusion.com/downloads/blazor) to check out our other controls.
-
-If you have any queries or require clarifications, please let us know in the comments section below. You can also contact us through our [support forums](https://www.syncfusion.com/forums), [support portal](https://support.syncfusion.com/create), or [feedback portal](https://www.syncfusion.com/feedback/blazor-components?control=charts). We are always happy to assist you!
+* **Online example**: https://blazor.syncfusion.com/demos/chart/marker-chart?theme=fluent2
