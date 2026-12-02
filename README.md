@@ -8,16 +8,16 @@ The implementation focuses on marker customization that can be applied to chart 
 
 ## Features
 
-- **Custom Data Marker Symbols** - Demonstrates how to customize data marker shapes in a Blazor Chart to improve data visualization.
-- **Multiple Marker Types** - Shows the usage of various built-in marker symbols such as Circle, Diamond, Rectangle, Triangle, Pentagon, and InvertedTriangle.
-- **Series-Level Customization** - Applies custom marker symbols to individual chart series for better distinction between data sets.
-- **Enhanced Data Visualization** - Improves chart readability by using visually distinctive marker shapes for data points.
-- **Data Point Identification** - Helps users quickly identify and analyze data values through customized marker representations.
-- **Flexible Marker Configuration** - Demonstrates configuring marker appearance, including symbol type, size, and visibility.
-- **Improved Chart Presentation** - Enhances the overall look and feel of charts with tailored marker designs.
-- **Interactive Chart Experience** - Combines customized markers with chart features such as tooltips, legends, and data labels.
-- **Syncfusion Chart Integration** - Showcases marker customization capabilities available in the Syncfusion Blazor Chart component.
-- **Business Reporting Scenario** - Provides a practical approach for highlighting important data trends, comparisons, and key performance indicators in charts.
+- **Custom data marker symbols** - Demonstrates how to customize data marker shapes in a Blazor Chart to improve data visualization.
+- **Multiple marker types** - Shows the usage of various built-in marker symbols such as Circle, Diamond, Rectangle, Triangle, Pentagon, and InvertedTriangle.
+- **Series-level customization** - Applies custom marker symbols to individual chart series for better distinction between data sets.
+- **Enhanced data visualization** - Improves chart readability by using visually distinctive marker shapes for data points.
+- **Data point identification** - Helps users quickly identify and analyze data values through customized marker representations.
+- **Flexible marker configuration** - Demonstrates configuring marker appearance, including symbol type, size, and visibility.
+- **Improved chart presentation** - Enhances the overall look and feel of charts with tailored marker designs.
+- **Interactive chart experience** - Combines customized markers with chart features such as tooltips, legends, and data labels.
+- **Syncfusion Chart integration** - Showcases marker customization capabilities available in the Syncfusion Blazor Chart component.
+- **Business reporting scenario** - Provides a practical approach for highlighting important data trends, comparisons, and key performance indicators in charts.
 
 ## Prerequisites
 
